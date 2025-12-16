@@ -1,0 +1,566 @@
+$date
+	Mon Nov 24 22:10:44 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module sdram_tb $end
+$var wire 16 ! sdram_dq [15:0] $end
+$var wire 1 " sdram_we_n $end
+$var wire 1 # sdram_ras_n $end
+$var wire 1 $ sdram_cs_n $end
+$var wire 1 % sdram_clk $end
+$var wire 1 & sdram_cke $end
+$var wire 1 ' sdram_cas_n $end
+$var wire 2 ( sdram_ba [1:0] $end
+$var wire 13 ) sdram_addr [12:0] $end
+$var wire 1 * data_valid $end
+$var wire 16 + data_out [15:0] $end
+$var wire 1 , busy $end
+$var reg 23 - addr_in [22:0] $end
+$var reg 1 . clk $end
+$var reg 16 / data_in [15:0] $end
+$var reg 1 0 drive_bus $end
+$var reg 16 1 fake_data [15:0] $end
+$var reg 1 2 rst_n $end
+$var reg 1 3 rw_req $end
+$var reg 1 4 start_op $end
+$scope module uut $end
+$var wire 23 5 addr_in [22:0] $end
+$var wire 1 . clk $end
+$var wire 16 6 data_in [15:0] $end
+$var wire 1 2 rst_n $end
+$var wire 1 3 rw_req $end
+$var wire 16 7 sdram_dq [15:0] $end
+$var wire 1 4 start_op $end
+$var wire 13 8 req_row [12:0] $end
+$var wire 13 9 req_col [12:0] $end
+$var wire 2 : req_bank [1:0] $end
+$var parameter 32 ; ACT $end
+$var parameter 4 < CMD_ACT $end
+$var parameter 4 = CMD_NOP $end
+$var parameter 4 > CMD_PRE $end
+$var parameter 4 ? CMD_RD $end
+$var parameter 4 @ CMD_REF $end
+$var parameter 4 A CMD_WR $end
+$var parameter 32 B IDLE $end
+$var parameter 32 C PRE $end
+$var parameter 32 D READ $end
+$var parameter 32 E REF $end
+$var parameter 32 F T_CL $end
+$var parameter 32 G T_RCD $end
+$var parameter 32 H T_REF $end
+$var parameter 32 I T_RFC $end
+$var parameter 32 J T_RP $end
+$var parameter 32 K WRITE $end
+$var reg 2 L active_bank [1:0] $end
+$var reg 13 M active_row [12:0] $end
+$var reg 1 , busy $end
+$var reg 16 N data_out [15:0] $end
+$var reg 1 * data_valid $end
+$var reg 1 O dq_oe $end
+$var reg 16 P dq_out [15:0] $end
+$var reg 1 Q miss_req $end
+$var reg 10 R ref_ctr [9:0] $end
+$var reg 1 S ref_req $end
+$var reg 1 T row_open $end
+$var reg 13 U sdram_addr [12:0] $end
+$var reg 2 V sdram_ba [1:0] $end
+$var reg 1 ' sdram_cas_n $end
+$var reg 1 & sdram_cke $end
+$var reg 1 % sdram_clk $end
+$var reg 1 $ sdram_cs_n $end
+$var reg 1 # sdram_ras_n $end
+$var reg 1 " sdram_we_n $end
+$var reg 3 W state [2:0] $end
+$var reg 10 X timer [9:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b11 K
+b10 J
+b110 I
+b1100001100 H
+b10 G
+b11 F
+b101 E
+b10 D
+b100 C
+b0 B
+b100 A
+b1 @
+b101 ?
+b10 >
+b111 =
+b11 <
+b1 ;
+$end
+#0
+$dumpvars
+b0 X
+b0 W
+bx V
+bx U
+0T
+0S
+b0 R
+0Q
+bx P
+0O
+bx N
+bx M
+bx L
+b0 :
+b0 9
+b0 8
+bz 7
+b0 6
+b0 5
+04
+03
+02
+bx 1
+00
+b0 /
+0.
+b0 -
+0,
+bx +
+x*
+bx )
+bx (
+1'
+1&
+x%
+0$
+1#
+1"
+bz !
+$end
+#5000
+0%
+1.
+#10000
+0.
+#15000
+1.
+#20000
+0.
+12
+#25000
+0*
+b1 R
+1.
+#30000
+0.
+#35000
+b10 R
+1.
+#40000
+0.
+#45000
+b11 R
+1.
+#50000
+0.
+#55000
+b100 R
+1.
+#60000
+0.
+#65000
+b101 R
+1.
+#70000
+0.
+#75000
+b110 R
+1.
+#80000
+0.
+#85000
+b111 R
+1.
+#90000
+0.
+#95000
+b1000 R
+1.
+#100000
+0.
+#105000
+b1001 R
+1.
+#110000
+0.
+#115000
+b1010 R
+1.
+#120000
+b10000 8
+0.
+14
+13
+b1010101010101010 /
+b1010101010101010 6
+b1000000000000 -
+b1000000000000 5
+#125000
+b1 W
+1,
+b1011 R
+1.
+#130000
+0.
+04
+#135000
+b1 X
+1T
+b10000 M
+b0 L
+b10000 )
+b10000 U
+b0 (
+b0 V
+0#
+b1100 R
+1.
+#140000
+0.
+#145000
+b10 X
+1#
+b1101 R
+1.
+#150000
+0.
+#155000
+b11 W
+b0 X
+b1110 R
+1.
+#160000
+0.
+#165000
+b1010101010101010 !
+b1010101010101010 7
+b1 X
+b1010101010101010 P
+b0 )
+b0 U
+0'
+0"
+1O
+b1111 R
+1.
+#170000
+0.
+#175000
+b10 X
+1'
+1"
+b10000 R
+1.
+#180000
+0.
+#185000
+bz !
+bz 7
+0O
+b0 W
+b0 X
+b10001 R
+1.
+#190000
+0.
+#195000
+0,
+b10010 R
+1.
+#200000
+0.
+#205000
+b10011 R
+1.
+#210000
+0.
+#215000
+b11 W
+1,
+b10100 R
+b101 9
+1.
+14
+b1011101110111011 /
+b1011101110111011 6
+b1000000000101 -
+b1000000000101 5
+#220000
+0.
+#225000
+b1011101110111011 !
+b1011101110111011 7
+b1 X
+b1011101110111011 P
+b101 )
+b101 U
+0'
+0"
+1O
+b10101 R
+1.
+04
+#230000
+0.
+#235000
+b10 X
+1'
+1"
+b10110 R
+1.
+#240000
+0.
+#245000
+bz !
+bz 7
+0O
+b0 W
+b0 X
+b10111 R
+1.
+#250000
+0.
+#255000
+0,
+b11000 R
+1.
+#260000
+0.
+#265000
+b11001 R
+1.
+#270000
+0.
+#275000
+1Q
+b100 W
+1,
+b11010 R
+b100000 8
+b0 9
+1.
+14
+b1100110011001100 /
+b1100110011001100 6
+b10000000000000 -
+b10000000000000 5
+#280000
+0.
+#285000
+b1 X
+0T
+b10000000101 )
+b10000000101 U
+0#
+0"
+b11011 R
+1.
+04
+#290000
+0.
+#295000
+b10 X
+1#
+1"
+b11100 R
+1.
+#300000
+0.
+#305000
+0Q
+b1 W
+b0 X
+b11101 R
+1.
+#310000
+0.
+#315000
+b1 X
+1T
+b100000 M
+b100000 )
+b100000 U
+0#
+b11110 R
+1.
+#320000
+0.
+#325000
+b10 X
+1#
+b11111 R
+1.
+#330000
+0.
+#335000
+b11 W
+b0 X
+b100000 R
+1.
+#340000
+0.
+#345000
+b1100110011001100 !
+b1100110011001100 7
+b1 X
+b1100110011001100 P
+b0 )
+b0 U
+0'
+0"
+1O
+b100001 R
+1.
+#350000
+0.
+#355000
+b10 X
+1'
+1"
+b100010 R
+1.
+#360000
+0.
+#365000
+bz !
+bz 7
+0O
+b0 W
+b0 X
+b100011 R
+1.
+#370000
+0.
+#375000
+0,
+b100100 R
+1.
+#380000
+0.
+#385000
+b100101 R
+1.
+#390000
+0.
+#395000
+b10 W
+1,
+b100110 R
+b101 9
+1.
+14
+03
+b10000000000101 -
+b10000000000101 5
+#400000
+0.
+#405000
+b1 X
+b101 )
+b101 U
+0'
+b100111 R
+1.
+04
+#410000
+0.
+#415000
+b10 X
+1'
+b101000 R
+1.
+#420000
+0.
+#425000
+b11 X
+b101001 R
+1.
+#430000
+0.
+#435000
+b0 W
+1*
+b1100101011111110 +
+b1100101011111110 N
+b0 X
+b101010 R
+b1100101011111110 !
+b1100101011111110 7
+1.
+10
+b1100101011111110 1
+#440000
+0.
+#445000
+0,
+0*
+b101011 R
+bz !
+bz 7
+1.
+00
+#450000
+0.
+#455000
+b101100 R
+1.
+#460000
+0.
+#465000
+b101101 R
+1.
+#470000
+0.
+#475000
+b101110 R
+1.
+#480000
+0.
+#485000
+b101111 R
+1.
+#490000
+0.
+#495000
+b110000 R
+1.
+#500000
+0.
+#505000
+b110001 R
+1.
+#510000
+0.
+#515000
+b110010 R
+1.
+#520000
+0.
+#525000
+b110011 R
+1.
+#530000
+0.
+#535000
+b110100 R
+1.
+#540000
+0.
+#545000
+b110101 R
+1.
